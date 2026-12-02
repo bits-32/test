@@ -3,6 +3,12 @@
 using namespace std;
 
 
+void ispisi(string naziv, int ramGB, bool ssd)
+{
+    cout << "Racunalo: " << naziv << " i ono ima " << ramGB << " GB rama i ima ssd: " << ssd << endl;
+
+}
+
 
 int main()
 {
@@ -23,12 +29,15 @@ int main()
     int ramGB4 = 64;
     bool ssd4 = false;
 
-    cout << "Racunalo: " << rac1 << " i ono ima " << ramGB1 << " rama i ima ssd: " << ssd1 << endl;
-    cout << "Racunalo: " << rac2 << " i ono ima " << ramGB2 << " rama i ima ssd: " << ssd2 << endl;
-    cout << "Racunalo: " << rac3 << " i ono ima " << ramGB3 << " rama i ima ssd: " << ssd3 << endl;
-    cout << "Racunalo: " << rac4 << " i ono ima " << ramGB4 << " rama i ima ssd: " << ssd4 << endl;
+    string rac5 = "PC-05";
+    int ramGB5 = 32;
+    bool ssd5 = true;
 
-    // DZ funkcija za ispis podataka
+    ispisi(rac1, ramGB1, ssd1);
+    ispisi(rac2, ramGB2, ssd2);
+    ispisi(rac3, ramGB3, ssd3);
+    ispisi(rac4, ramGB4, ssd4);
+    ispisi(rac5, ramGB5, ssd5);
 
     return 0;
 }
